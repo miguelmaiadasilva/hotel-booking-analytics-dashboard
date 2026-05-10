@@ -1,0 +1,23 @@
+# SQLite database files
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# SQLite temporary files
+*.db-journal
+*.sqlite-journal
+*.sqlite3-journal
+*.db-wal
+*.db-shm
+
+# Power BI temporary/cache files
+*.tmp
+*.temp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# DBeaver workspace/temp files
+.metadata/
+.dbeaver/
