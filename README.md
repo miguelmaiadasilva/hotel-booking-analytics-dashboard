@@ -46,7 +46,10 @@ The data preparation process included:
 
 ## Data Model
 
-The Power BI model follows a star schema structure.
+The Power BI model follows a star schema structure, with `FactBookings` as the central fact table and multiple dimension tables used for filtering and analysis.
+
+![Data Model](images/00_data_model_star_schema.png)
+
 
 ### Fact Table
 
